@@ -16,23 +16,23 @@
     "update:forecast": "node tools/forecast-data/update.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.3",
-    "@astrojs/react": "^7.0.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.5",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "tailwindcss": "^4.3.3",
-    "three": "^0.186.1"
+    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/react": "^7.1.9",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260924.1",
-    "@types/react": "^19.3.0",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@types/three": "^0.186.0",
-    "prettier": "^3.9.9",
-    "prettier-plugin-astro": "^1.1.0",
+    "@types/three": "^0.187.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
     "typescript": "^7.0.2",
-    "wrangler": "^4.139.0"
+    "wrangler": "^4.169.1"
   }
 }
