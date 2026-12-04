@@ -476,9 +476,10 @@ const pageData = JSON.stringify({ ...model, colors }).replace(/</g, "\\u003c");
     // The chart starts where the trend fit does. Earlier records stay in the data so the staircase
     // carries the standing record in from the left edge.
     const X0 = toYear(TREND_START_DATE);
-    // The standing record's step runs to today, and the chart always reaches past both it and the latest model
+    // The standing record's step runs to today, and the chart ends at the close of the year holding
+    // today or the latest model, whichever is later: the axis only gains a year once that year begins
     const NOW = toYear(Date.now());
-    const X1 = Math.ceil(Math.max(points[n - 1].x, NOW) + 0.08);
+    const X1 = Math.floor(Math.max(points[n - 1].x, NOW)) + 1;
     const stepEnd = Math.max(points[n - 1].x, NOW);
     const firstVisible = points.findIndex((p) => p.x >= X0);
     const visible = (i: number) => i >= firstVisible;
