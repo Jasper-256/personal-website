@@ -139,8 +139,8 @@ claude-opus-4-5-20251101_16K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (16k thi
 claude-opus-4-5-20251101_32K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (32k thinking),Anthropic,United States of America,API access,
 claude-opus-4-5-20251101_48K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (48k thinking),Anthropic,United States of America,API access,
 claude-opus-4-5-20251101_59K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (59k thinking),Anthropic,United States of America,API access,
+claude-opus-4-5-20251101_60K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (60k thinking),Anthropic,United States of America,API access,
 claude-opus-4-5-20251101_64K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (64k thinking),Anthropic,United States of America,API access,
-claude-opus-4-5-20251101_128K,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (128k thinking),Anthropic,United States of America,API access,
 claude-opus-4-5-20251101_high,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (high),Anthropic,United States of America,API access,
 claude-opus-4-5-20251101_low,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (low),Anthropic,United States of America,API access,
 claude-opus-4-5-20251101_unknown,Claude Opus 4.5,2025-11-24,Claude Opus 4.5 (unknown thinking),Anthropic,United States of America,API access,
@@ -511,6 +511,9 @@ gemma-4-31b-it_minimal,Gemma 4 31B IT,2026-04-02,Gemma 4 31B IT,Google DeepMind,
 gemma-4-31B-it-qat-w4a16-ct,Gemma 4 31B IT QAT,2026-06-05,Gemma 4 31B IT QAT (thinking),Google DeepMind,United States of America,Open weights (unrestricted),
 gemma-4-31B-it-qat-w4a16-ct_none,Gemma 4 31B IT QAT,2026-06-05,Gemma 4 31B IT QAT (no thinking),Google DeepMind,United States of America,Open weights (unrestricted),
 gemma-4-31B-it-qat-w4a16-ct_unknown,Gemma 4 31B IT QAT,2026-06-05,Gemma 4 31B IT QAT (unknown),Google DeepMind,United States of America,Open weights (unrestricted),
+gemma-4-31B-it-self-hosted,Gemma 4 31B IT,2026-04-02,Gemma 4 31B IT (thinking),Google DeepMind,United States of America,Open weights (restricted use),
+gemma-4-31B-it-self-hosted_none,Gemma 4 31B IT,2026-04-02,Gemma 4 31B IT (no thinking),Google DeepMind,United States of America,Open weights (restricted use),
+gemma-4-31B-it-self-hosted_unknown,Gemma 4 31B IT,2026-04-02,Gemma 4 31B IT (unknown),Google DeepMind,United States of America,Open weights (restricted use),
 gemma-7b,Gemma 7B,2024-02-21,,Google DeepMind,United States of America,Open weights (restricted use),3.07e+23
 gemma2:27b-instruct-q8_0,Gemma 2 27B,2024-06-27,,Google DeepMind,United States of America,Open weights (restricted use),2.106e+24
 glaive-swe-v1,glaive-swe-v1,,,,,,
@@ -726,6 +729,12 @@ gpt-6.2-sol_max,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (max),OpenAI,United States of
 gpt-6.2-sol_medium,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (medium),OpenAI,United States of America,API access,
 gpt-6.2-sol_unknown,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (unknown thinking),OpenAI,United States of America,API access,
 gpt-6.2-sol_xhigh,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (xhigh),OpenAI,United States of America,API access,
+gpt-6.3-astra_high,GPT-6.3 Astra,2026-12-11,GPT-6.3 Astra (high),OpenAI,United States of America,API access,
+gpt-6.3-astra_low,GPT-6.3 Astra,2026-12-11,GPT-6.3 Astra (low),OpenAI,United States of America,API access,
+gpt-6.3-astra_max,GPT-6.3 Astra,2026-12-11,GPT-6.3 Astra (max),OpenAI,United States of America,API access,
+gpt-6.3-astra_medium,GPT-6.3 Astra,2026-12-11,GPT-6.3 Astra (medium),OpenAI,United States of America,API access,
+gpt-6.3-astra_unknown,GPT-6.3 Astra,2026-12-11,GPT-6.3 Astra (unknown thinking),OpenAI,United States of America,API access,
+gpt-6.3-astra_xhigh,GPT-6.3 Astra,2026-12-11,GPT-6.3 Astra (xhigh),OpenAI,United States of America,API access,
 gpt-j-6b,GPT-J-6B,2021-08-05,,"EleutherAI,LAION","United States of America,Germany",Open weights (unrestricted),1.5e+22
 gpt-neo-2.7B,GPT-Neo-2.7B,2021-03-30,,EleutherAI,United States of America,Open weights (unrestricted),7.9e+21
 gpt-neox-20b,GPT-NeoX-20B,2022-04-07,,EleutherAI,United States of America,Open weights (unrestricted),9.31627008e+22
@@ -786,6 +795,9 @@ grok-4.20-0309-reasoning,Grok 4.20,2026-02-17,,xAI,United States of America,API 
 grok-build-0.1,Grok Build 0.1,2026-05-29,Grok Build 0.1,xAI,United States of America,API access,
 grok-code-fast-1,grok-code-fast-1,2025-08-28,,,,,
 Hermes-2-Theta-Llama-3-70B,Hermes 2 Theta Llama-3 70B,2024-06-20,,"Nous Research,Arcee AI",United States of America,Open weights (restricted use),
+hy4-fp8-modal_high,Tencent Hy4,2026-11-04,"Tencent Hy4 (FP8, high)",Tencent,China,Open weights (restricted use),
+hy4-fp8-modal_none,Tencent Hy4,2026-11-04,"Tencent Hy4 (FP8, none)",Tencent,China,Open weights (restricted use),
+hy4-fp8-modal_unknown,Tencent Hy4,2026-11-04,"Tencent Hy4 (FP8, unknown)",Tencent,China,Open weights (restricted use),
 hy4-preview_unknown,Tencent Hy4 preview,2026-08-28,Tencent Hy4 preview (unknown),Tencent,China,Open weights (unrestricted),
 Inflection-1,Inflection-1,2023-06-22,,Inflection AI,United States of America,Hosted access (no API),1.0001e+24
 Inkling,Inkling,2026-07-15,Inkling,Thinking Machines,United States of America,Open weights (unrestricted),1.1e+25
@@ -980,6 +992,13 @@ muse-ember-1.0_medium,Muse Ember,2026-11-09,Muse Ember (medium),Meta AI,United S
 muse-ember-1.0_minimal,Muse Ember,2026-11-09,Muse Ember (minimal),Meta AI,United States of America,API access,
 muse-ember-1.0_unknown,Muse Ember,2026-11-09,Muse Ember (unknown),Meta AI,United States of America,API access,
 muse-ember-1.0_xhigh,Muse Ember,2026-11-09,Muse Ember (xhigh),Meta AI,United States of America,API access,
+muse-ember-1.1_high,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (high),Meta AI,United States of America,API access,
+muse-ember-1.1_low,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (low),Meta AI,United States of America,API access,
+muse-ember-1.1_max,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (max),Meta AI,United States of America,API access,
+muse-ember-1.1_medium,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (medium),Meta AI,United States of America,API access,
+muse-ember-1.1_minimal,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (minimal),Meta AI,United States of America,API access,
+muse-ember-1.1_unknown,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (unknown),Meta AI,United States of America,API access,
+muse-ember-1.1_xhigh,Muse Ember 1.1,2026-12-08,Muse Ember 1.1 (xhigh),Meta AI,United States of America,API access,
 muse-glimmer_high,Muse Glimmer,2026-08-10,Muse Glimmer (high),Meta AI,United States of America,Open weights (unrestricted),
 muse-spark,Muse Spark,2026-04-08,Muse Spark,Meta AI,United States of America,API access,
 muse-spark-1.1,Muse Spark 1.1,2026-07-09,Muse Spark 1.1,Meta AI,United States of America,API access,
