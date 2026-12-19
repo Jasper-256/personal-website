@@ -483,12 +483,17 @@ const pageData = JSON.stringify({ ...model, colors }).replace(/</g, "\\u003c");
     const stepEnd = Math.max(points[n - 1].x, NOW);
     const firstVisible = points.findIndex((p) => p.x >= X0);
     const visible = (i: number) => i >= firstVisible;
-    // Axis ranges follow the visible data, with a little headroom around the scores
+    // The axis runs from the gridline just below the lowest visible score (bottom of its confidence
+    // interval) to the gridline just above the highest one (top of its interval), so both edges are
+    // labeled gridlines and no whisker touches them. Gridlines go every 10 points, or every 20 when
+    // that would span more than 100.
     const inView = points.slice(firstVisible);
     const entering = points[firstVisible - 1]; // the record the staircase carries into view
-    const Y0 = Math.floor((Math.min(...inView.map((p) => p.lo ?? p.eci), ...(entering ? [entering.eci] : [])) - 1) / 5) * 5;
-    const Y1 = Math.ceil((Math.max(...inView.map((p) => p.hi ?? p.eci)) + 1) / 10) * 10;
-    const Y_STEP = Y1 - Y0 > 100 ? 20 : 10;
+    const lowest = Math.min(...inView.map((p) => p.lo ?? p.eci), ...(entering ? [entering.eci] : []));
+    const highest = Math.max(...inView.map((p) => p.hi ?? p.eci));
+    const axisRange = (step: number) => [(Math.ceil(lowest / step) - 1) * step, (Math.floor(highest / step) + 1) * step];
+    const Y_STEP = (([lo, hi]) => (hi - lo > 100 ? 20 : 10))(axisRange(10));
+    const [Y0, Y1] = axisRange(Y_STEP);
 
     let firstRender = true;
     let activeIndex = -1;
